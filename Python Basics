@@ -1,0 +1,123 @@
+# 🐍 Python Basic Syntax
+
+A quick-reference cheat sheet and practice file covering the core syntax rules and fundamentals of Python programming.
+
+# ==========================================
+# 1. COMMENTS & OUTPUT
+# ==========================================
+# This is a single-line comment
+
+"""
+This is a multi-line comment
+or docstring used for documentation.
+"""
+
+print("Hello, Python!")  # Basic output
+
+
+# ==========================================
+# 2. VARIABLES & DATA TYPES
+# ==========================================
+name = "Alex"           # String (str)
+age = 20                # Integer (int)
+gpa = 8.75              # Float (float)
+is_student = True       # Boolean (bool)
+
+# f-strings (Formatted String Literals)
+print(f"Name: {name}, Age: {age}, GPA: {gpa}, Student: {is_student}")
+
+# Type checking & Type casting
+print(type(age))        # <class 'int'>
+age_str = str(age)      # Convert int to str
+
+
+# ==========================================
+# 3. OPERATORS
+# ==========================================
+a, b = 10, 3
+print("Addition:", a + b)         # 13
+print("Floor Division:", a // b)  # 3 (removes decimal)
+print("Modulus:", a % b)          # 1 (remainder)
+print("Exponent:", a ** b)        # 1000 (10^3)
+
+# Comparison & Logical Operators
+print(a > b and b > 1)            # True
+print(not (a == b))               # True
+
+
+# ==========================================
+# 4. CONDITIONAL STATEMENTS (INDENTATION)
+# ==========================================
+score = 85
+
+if score >= 90:
+    print("Grade: A")
+elif score >= 75:
+    print("Grade: B")
+else:
+    print("Grade: C")
+
+
+# ==========================================
+# 5. LOOPS
+# ==========================================
+# For loop with range()
+for i in range(1, 4):
+    print(f"Count: {i}")
+
+# While loop with break & continue
+count = 0
+while count < 5:
+    count += 1
+    if count == 2:
+        continue  # Skips printing 2
+    if count == 4:
+        break     # Stops loop at 4
+    print(f"While count: {count}")
+
+
+# ==========================================
+# 6. DATA STRUCTURES (COLLECTIONS)
+# ==========================================
+# List (Ordered, Mutable)
+fruits = ["apple", "banana", "cherry"]
+fruits.append("mango")
+print("List:", fruits[0])
+
+# Tuple (Ordered, Immutable)
+coordinates = (10, 20)
+print("Tuple:", coordinates[1])
+
+# Set (Unordered, Unique items only)
+unique_nums = {1, 2, 2, 3}
+print("Set:", unique_nums)  # Output: {1, 2, 3}
+
+# Dictionary (Key-Value pairs)
+student = {"name": "Alex", "branch": "CSE"}
+student["year"] = 2
+print("Dict:", student["branch"])
+
+
+# ==========================================
+# 7. FUNCTIONS
+# ==========================================
+def greet_user(username, role="Developer"):
+    return f"Welcome, {username}! Role: {role}"
+
+message = greet_user("Alex")
+print(message)
+
+# Lambda (One-line anonymous function)
+square = lambda x: x * x
+print("Square of 5:", square(5))
+
+
+# ==========================================
+# 8. ERROR HANDLING (TRY / EXCEPT)
+# ==========================================
+try:
+    result = 10 / 0
+except ZeroDivisionError:
+    print("Error: Cannot divide by zero!")
+finally:
+    print("Execution finished.")
