@@ -1,0 +1,42 @@
+# ==========================================
+# 9. LIST COMPREHENSIONS
+# ==========================================
+# A concise way to create lists in one line
+numbers = [1, 2, 3, 4, 5]
+squares = [n ** 2 for n in numbers]
+even_numbers = [n for n in numbers if n % 2 == 0]
+
+print("Squares:", squares)        # [1, 4, 9, 16, 25]
+print("Evens:", even_numbers)     # [2, 4]
+
+
+# ==========================================
+# 10. FILE HANDLING
+# ==========================================
+# Writing to a file ('w' overwrites, 'a' appends)
+with open("sample.txt", "w") as file:
+    file.write("Hello, this is a test file.\n")
+    file.write("Python makes file handling easy!")
+
+# Reading from a file ('r' reads)
+with open("sample.txt", "r") as file:
+    content = file.read()
+    print("File Content:\n", content)
+
+
+# ==========================================
+# 11. OBJECT-ORIENTED PROGRAMMING (OOP)
+# ==========================================
+class Student:
+    # Constructor (__init__ runs when an object is created)
+    def __init__(self, name, branch):
+        self.name = name
+        self.branch = branch
+
+    # Method (function inside a class)
+    def introduce(self):
+        return f"Hi, I'm {self.name} from {self.branch}."
+
+# Creating an object (instance of the class)
+s1 = Student("Alex", "Computer Science")
+print(s1.introduce())
